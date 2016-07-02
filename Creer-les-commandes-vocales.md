@@ -11,4 +11,4 @@
 
 **Comment creer ses propres commandes.**
 
-En editant le fichier xml, vous pouvez recuperer les commandes internes a rhonda sinon vous pouvez creer un fichier shell et le mettre dans le repertoire "shell". Rhonda aura la possibilitée, soit de le lire, soit de l'executer, soit les deux.
+En editant le fichier xml, vous pouvez recuperer les commandes internes a rhonda sinon vous pouvez creer un fichier shell et le mettre dans le repertoire "shell". Rhonda aura la possibilitée, soit de le lire (de lire le resultat qui apparaitrait en console), soit de l'executer, soit les deux.
