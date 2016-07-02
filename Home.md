@@ -1,1 +1,1 @@
-Welcome to the Rhonda wiki!
+Utiliser le menu sur le cote.
