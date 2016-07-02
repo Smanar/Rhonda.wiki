@@ -7,3 +7,7 @@
 - Qu'y a t'il au cinema cette semaine.
 - Que va etre la meteo de demain.
 - Executes le fichier de commandes speciales.
+
+
+**Comment creer ses propres commandes.**
+En editant le fichier xml, vous pouvez recuperer les commandes internes a rhonda sinon vous pouvez creer un fichier shell et le mettre dans le repertoire "shell". Rhonda aura la possibilitée, soit de le lire, soit de l'executer, soit les deux.
