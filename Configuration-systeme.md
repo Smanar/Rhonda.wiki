@@ -15,7 +15,8 @@ ctl.!default {
 }
 ```
 
->cat /proc/asound/modules
+>cat /proc/asound/modules   
+
 ```
  0 snd_bcm2835
  1 snd_usb_audio
